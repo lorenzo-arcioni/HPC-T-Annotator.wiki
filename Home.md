@@ -1,4 +1,4 @@
-# HPC-Annotator
+## HPC-Annotator
 
 HPC Annotator is a parallelization tool that increases the performance of BLAST and Diamond annotation software. 
 
