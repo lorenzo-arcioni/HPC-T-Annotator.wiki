@@ -8,3 +8,4 @@ We notice how the overall execution time continues to decrease as the number of 
 
 <p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/Hyla-sarda_table.png" alt="Hyla sarda times" style="height:70%; width:70%;"/></p>
 <p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/Hyla-sarda_graph.png" alt="Hyla sarda Times Graph" style="height:60%; width:60%;"/></p>
+<p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/Hyla-sarda_speedup.png" alt="Hyla sarda Speed-Up Graph" style="height:60%; width:60%;"/></p>
