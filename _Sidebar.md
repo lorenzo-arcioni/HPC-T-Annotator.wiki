@@ -1,6 +1,6 @@
 **Table of content:**
 
-- [Prerequisites](#prerequisites)
+- [Introduction](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki#introduction)
 - [Get started](#get-started)
 - [Running](#running)
   - [Options for command-line execution](#Options-for-command-line-execution)
