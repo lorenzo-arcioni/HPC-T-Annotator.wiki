@@ -1,7 +1,7 @@
 **Table of content:**
 
 - [Introduction](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki#introduction)
-- [Get started](#get-started)
+- [Installation](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Installation)
 - [Running](#running)
   - [Options for command-line execution](#Options-for-command-line-execution)
   - [`pre-commit` hook](#pre-commit-hook)
