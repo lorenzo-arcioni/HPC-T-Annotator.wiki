@@ -6,6 +6,7 @@
   - [Mandatory options](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Running#mandatory-options)
   - [Other options](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Running#other-options)
   - [BLAST/Diamond further options](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Running#blastdiamond-further-options)
+  - [Command-line example](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Running#command-line-example)
 - [markdownlint](#markdownlint)
 - [VS Code](#vs-code)
   - [VS Code internal settings](#vs-code-internal-settings)
