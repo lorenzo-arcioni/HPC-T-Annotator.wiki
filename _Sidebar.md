@@ -9,4 +9,4 @@
   - [Command-line example](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Running#command-line-example)
 - [Tutorial](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Tutorial)
 - [Algorithm structure](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Algorithm-structure)
-- [Benchmarks]()
+- [Benchmarks](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Benchmarks)
