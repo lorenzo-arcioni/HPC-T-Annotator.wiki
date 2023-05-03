@@ -2,7 +2,7 @@ The purpose of this tutorial is to show an example of execution that the user ca
 
 First, we start by cloning the repository into a folder on our filesystem on the HPC machine
 ```sh
-git clone https://github.com/tcastrignan/HPC-Annotator
+git clone https://github.com/lorenzo-arcioni/HPC-Annotator
 ```
 After that, move to the HPC-Annotator directory.
 ```sh
