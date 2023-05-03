@@ -2,7 +2,7 @@
 
 - [Introduction](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki#introduction)
 - [Installation](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Installation)
-- [Running](#running)
+- [Running](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Running)
   - [Options for command-line execution](#Options-for-command-line-execution)
   - [`pre-commit` hook](#pre-commit-hook)
 - [markdownlint](#markdownlint)
