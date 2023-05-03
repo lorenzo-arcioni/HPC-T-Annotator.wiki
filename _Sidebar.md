@@ -1,0 +1,13 @@
+**Table of content:**
+
+- [Prerequisites](#prerequisites)
+- [Get started](#get-started)
+- [Running](#running)
+  - [Options for command-line execution](#Options-for-command-line-execution)
+  - [`pre-commit` hook](#pre-commit-hook)
+- [markdownlint](#markdownlint)
+- [VS Code](#vs-code)
+  - [VS Code internal settings](#vs-code-internal-settings)
+  - ["Paste Image" extenstion](#paste-image-extenstion)
+  - ["Markdown All in One" extension](#markdown-all-in-one-extension)
+  - ["markdownlint" extension](#markdownlint-extension)
