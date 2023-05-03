@@ -1,7 +1,6 @@
-## Running
-### Options for command-line execution
+## Options for command-line execution
 There are several options available
-#### Mandatory options
+### Mandatory options
 
 - `-i <file.fasta>`
     Path to the query input file in multi-FASTA format. 
@@ -12,7 +11,7 @@ There are several options available
 - `-T <function>`
     blastp and blastx are available.
 
-#### Other options
+### Other options
 
 - `-h`
     Shows the usage of the software.
@@ -33,7 +32,7 @@ There are several options available
 - `--htcondor`
     Use this option only if the computation will be run on a cluster with HTCondor as the workload manager.
 
-#### BLAST/Diamond further options
+### BLAST/Diamond further options
 It is of course possible to give further options to the BLAST and Diamond software, this is done via prepared files located in the **Bases** directory.
 Simply add the options in the respective file, depending on which tool you are using BLAST or Diamond.
 
@@ -46,7 +45,7 @@ For example in the diamond additional options file we can insert:
 ```
 It is **mandatory** to enter the options all on one line.
 
-### Command-line example
+## Command-line example
 A command-line example using the diamond suite.
 ```sh
 ./main.sh -i /home/user/assembly/slow_fast_degs_hs.fasta -b /home/user/BANCHE_OMOLOGY/diamond -T blastx -t 48 -D -d /home/user/BANCHE_OMOLOGY/NR/nr.dmnd -p 50
