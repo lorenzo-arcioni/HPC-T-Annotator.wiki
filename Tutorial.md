@@ -10,6 +10,6 @@ cd HPC-Annotator
 ```
 And finally we run the **main** script with the following parameters, the computation will be completed in a few seconds.
 ```sh
-./main.sh -i ./Tutorial/Bohle_iridovirus/cds_from_genomic.fna -t 4 -b /home/user/diamond/diamond -d /home/user/swiss-prot/swissprot.dmnd -T blastx -p 2 -D
+./main.sh -i ./Tutorial/Bohle_iridovirus/cds_from_genomic.fna -t 4 -b `diamond path` -d `database path` -T blastx -p 2 -D
 ```
 Eventually, we will find the output file of the calculation in the **tmp** directory with the name **final_blast.tsv**.
