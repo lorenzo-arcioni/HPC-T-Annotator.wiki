@@ -16,6 +16,6 @@ The following benchmark was executed using Diamond on the Swiss-Prot protein dat
 
 Speed-up is a metric used to measure the improvement in performance of a program or system when executing a specific task using multiple processors or resources, compared to when using a single processor or resource. It is defined as the ratio of the time taken to complete the task using a single processor or resource, to the time taken to complete the same task using multiple processors or resources.
 
-<p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/Hyla-sarda_speedup.png" alt="Hyla sarda Speed-Up Graph" style="height:60%; width:60%;"/></p>
+<p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/Hyla-sarda_speedup.png" alt="Hyla sarda Speed-Up Graph" style="height:40%; width:40%;"/></p>
 
 As we can see, the software's speed-up is expected to increase as the number of processors available for computation increases. In other words, the more processes (jobs) we use to divide the workload of the annotation software, the greater performance gain we would have.
