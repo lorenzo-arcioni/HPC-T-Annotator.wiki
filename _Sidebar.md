@@ -10,3 +10,6 @@
 - [Tutorial](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Tutorial)
 - [Algorithm structure](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Algorithm-structure)
 - [Benchmarks](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Benchmarks)
+  - [Mandatory options](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Running#mandatory-options)
+  - [Other options](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Running#other-options)
+  - [BLAST/Diamond further options](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Running#blastdiamond-further-options)
