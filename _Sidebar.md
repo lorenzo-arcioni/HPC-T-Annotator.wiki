@@ -10,6 +10,7 @@
   - [Execution pipeline](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Running#execution-pipeline-example)
 - [Tutorial](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Tutorial)
 - [Algorithm structure](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Algorithm-structure)
+- [Log files](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Log-files)
 - [Benchmarks](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Benchmarks)
   - [Benchmark 1](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Benchmarks#benchmark-1)
   - [Benchmark 2](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Benchmarks#benchmark-2)
