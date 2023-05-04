@@ -4,6 +4,8 @@ A performance analysis was carried out on the entire application aimed at estima
 
 We notice how the overall execution time continues to decrease as the number of processes used increases; this data does not surprise us as we expect this trend until the number of processes equals the number of sequences (in this way, each process is assigned only one sequence). However, this is not always possible, as the number of sequences can be very high and it would not be possible to have such a high number of nodes on physical machines.
 
+The following benchmark was executed using Diamond on the Swiss-Prot protein database, which includes taxonomic information and has a size of approximately 357MB (in the version optimized for the Diamond software). As benchmark references, the transcripts of the following organisms  were analyzed, obtained using the blastx function of the Diamond tool.
+
 <p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/Benchmark-SP-table.PNG" alt="Organisms times" style="height:90%; width:90%;"/></p>
 <p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/diamond_graph.png" alt="Organisms Times Graph" style="height:80%; width:80%;"/></p>
 <p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/Hyla-sarda_speedup.png" alt="Hyla sarda Speed-Up Graph" style="height:60%; width:60%;"/></p>
