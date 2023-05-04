@@ -69,9 +69,14 @@ So we extract the generated code.
 ```sh
 tar -zxf hpc_annotator.tar && rm hpc_annotator.tar
 ```
-Once this is done, you have everything you need to manage and start the computation, so all you have to do is run:
+Once this is done, you have everything you need to manage and start the computation, so all you have to do is run (if you are on Slurm):
 
 ```sh
 sbatch start.sh
 ```
+Or (if you are on HTCondor):
+```sh
+condor_submit start.sh
+```
+
 At the end of the calculation, the output will be in the **tmp** directory with the name **final_blast.tsv**.
