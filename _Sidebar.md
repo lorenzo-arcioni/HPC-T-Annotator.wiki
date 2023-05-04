@@ -12,4 +12,4 @@
 - [Benchmarks](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Benchmarks)
   - [Benchmark 1](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Benchmarks#benchmark-1)
   - [Benchmark 2](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Benchmarks#benchmark-2)
-  - [Speed-Up analysis](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Running#blastdiamond-further-options)
+  - [Speed-Up analysis](https://github.com/lorenzo-arcioni/HPC-Annotator/wiki/Benchmarks#speed-up-analysis)
