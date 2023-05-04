@@ -1,7 +1,7 @@
 If you are using a workload manager to run HPC-Annotator, the following process management tools can be useful.
 
 ## Monitoring and error checking
-During the computation, its status can be monitored via the script.
+During the computation, its status can be monitored via the script **monitor.sh**.
 ```sh
 ./monitor.sh
 ```
@@ -25,4 +25,11 @@ For example, if you want to change the execution time to all partial scripts and
 ```sh
 find . -name script.sh -exec sed -i "s/#SBATCH --time=3:00:00/#SBATCH --time=5:00:00/" {} \;
 ./slurm_error_checker.sh
+```
+
+## Abort the computation
+It is possible to cancel the entire computation by terminating all processes through the script **cancel.sh**.
+
+```sh
+./cancel.sh
 ```
