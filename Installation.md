@@ -8,7 +8,7 @@ If you are running on a cluster (where usually several versions are available) m
 ## Get started
 First, we start by cloning the repository into a folder on our filesystem on your local machine (can be also the cluster).
 ```sh
-git clone https://github.com/tcastrignan/HPC-Annotator
+git clone https://github.com/lorenzo-arcioni/HPC-Annotator
 ```
 So we extract the virtual environment.
 ```sh
