@@ -1,5 +1,6 @@
 ## Options for command-line execution
-There are several options available
+There are several options available.
+Remember that it is absolutely necessary that the paths provided as input to the main.sh script are absolute paths and not relative paths.
 ### Mandatory options
 
 - `-i <file.fasta>`
