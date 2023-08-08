@@ -1,6 +1,6 @@
 # Introduction
 
-HPC Annotator is a parallelization tool that increases the performance of BLAST and Diamond annotation software. 
+HPC Annotator is a parallelization tool that increases the performance of BLAST and Diamond alignment software. 
 
 The key features are:
 
