@@ -47,12 +47,12 @@ For example in the diamond additional options file we can insert:
 It is **mandatory** to enter the options all on one line.
 
 ## Execution pipeline example
-After cloning the repository and extracting the TAR archive, you can proceed as follows: perform the code generation phase, upload (if necessary) the generated TAR package to the HPC machine, and then start the computation.
+After cloning the repository, you can proceed as follows: perform the code generation phase, upload (if necessary) the generated TAR package to the HPC machine, and then start the computation.
 ### Generation of code
 #### Command-line generation
 A command-line example using the diamond suite.
 ```sh
-./main.sh -i /home/user/assembly/slow_fast_degs_hs.fasta -b /home/user/BANCHE_OMOLOGY/diamond -T blastx -t 48 -D -d /home/user/BANCHE_OMOLOGY/NR/nr.dmnd -p 50
+./main.sh -i /home/user/assembly/slow_fast_degs_hs.fasta -b /home/user/bin/diamond -T blastx -t 48 -D -d /home/user/NR/nr.dmnd -p 50
 ```
 In this case, we will divide the computation (and the input file) into 50 parts that will be processed simultaneously (with 48 threads each). In the end, the outputs of the 50 jobs will be combined into a single file.
 
@@ -68,7 +68,7 @@ In this case we have split the computation into 100 jobs using the BLAST suite.
 ### Execution on HPC machine
 So we extract the generated code.
 ```sh
-tar -zxf hpc_annotator.tar && rm hpc_annotator.tar
+tar -zxf hpc-t-annotator.tar && rm hpc-t-annotator.tar
 ```
 Once this is done, you have everything you need to manage and start the computation, so all you have to do is run (if you are on Slurm):
 
