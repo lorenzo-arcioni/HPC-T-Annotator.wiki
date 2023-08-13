@@ -2,11 +2,11 @@ The purpose of this tutorial is to show an example of execution that the user ca
 
 First, we start by cloning the repository into a folder on our filesystem on the HPC machine
 ```sh
-git clone https://github.com/lorenzo-arcioni/HPC-Annotator
+git clone https://github.com/lorenzo-arcioni/HPC-T-Annotator
 ```
-After that, move to the HPC-Annotator directory.
+After that, move to the HPC-T-Annotator directory.
 ```sh
-cd HPC-Annotator
+cd HPC-T-Annotator
 ```
 And finally we run the **main** script with the following parameters, the computation will be completed in a few seconds.
 ```sh
