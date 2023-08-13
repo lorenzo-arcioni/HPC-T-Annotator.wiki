@@ -3,3 +3,6 @@ The operations of the application, at a high level, can be summarised as follows
 <p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/Logic-diagram.png" alt="Logic-diagram" style="height:60%; width:60%;"/></p>
 
 The scattering algorithm used in the application is the Cyclic-Distribution, which consists of cyclically assigning the sequences within the input file. Therefore, let N be the number of processes, process 0 will have assigned sequences: sequence 0, sequence N, sequence 2N, and so on. Similarly, process 1 will have assigned sequences: sequence 1, sequence N+1, sequence 2N+1, and so on. This ensures adequate load balancing since sequences in multi-FASTA files are usually ordered from longest to shortest. With traditional assignment, process 0 would have been assigned the first sequences (the largest ones in the file), while the last process would have been assigned the last ones, resulting in significant overload of the first process, which would become the bottleneck of the application.
+
+
+<p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/logic-diagram2.png" alt="Logic-diagram" style="height:60%; width:60%;"/></p>
