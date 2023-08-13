@@ -49,6 +49,7 @@ It is **mandatory** to enter the options all on one line.
 ## Execution pipeline example
 After cloning the repository, you can proceed as follows: perform the code generation phase, upload (if necessary) the generated TAR package to the HPC machine, and then start the computation.
 ### Generation of code
+There are two methods for generating the scripts.
 #### Command-line generation
 A command-line example using the diamond suite.
 ```sh
