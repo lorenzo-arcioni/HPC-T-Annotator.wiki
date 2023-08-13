@@ -1,5 +1,23 @@
 ## Benchmark 1
 A performance analysis was carried out on the entire application aimed at estimating the computation times on HPC platforms and highlighting the causes of slowdowns derived from such platforms. In particular, it emerged that, while achieving excellent performance on non-overloaded machines, performance tends to decrease when using the software on machines with high competition for job execution. The ideally achievable performance of the software (expected time) is still reported in the graphs to provide a clear idea of the execution times on dedicated machines or non-overloaded ones - the expected time is the time the entire algorithm would take if all processes started at the same time. As for performance analysis, we will use the transcriptome of Hyla Sarda (Mediterranean tree frog) as a reference and annotate it using the Diamond tool on the Swiss-Prot database, respectively using: 1, 10, 100, 200, 300 processes.
+
+\begin{table*}[ht]
+\centering
+\caption{Performance metrics for \textit{Hyla sarda} transcriptome aligment using Diamond software with Swiss-Prot database on HPC Cluster}
+\begin{tabular}{ccccccc}
+\toprule
+\textbf{Processes} & \textbf{Expected Time (min)} & \textbf{Actual Time (min)} & \textbf{Speed-Up (Expected)} & \textbf{Speed-Up (Actual)} & \textbf{Efficiency (Expected)} & \textbf{Efficiency (Actual)} \\
+\midrule
+1 & 118.32 & 118.32 & 1.00 & 1.00 & 100.00\% & 100.00\% \\
+10 & 93.21 & 101.38 & 1.27 & 1.17 & 12.69\% & 11.67\% \\
+100 & 64.40 & 76.43 & 1.84 & 1.55 & 1.84\% & 1.55\% \\
+200 & 15.08 & 26.39 & 7.85 & 4.48 & 3.92\% & 2.24\% \\
+300 & 6.54 & 12.22 & 18.09 & 9.68 & 6.03\% & 3.23\% \\
+\bottomrule
+\label{table:hylasarda}
+\end{tabular}
+\end{table*}
+
 <p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/Hyla-sarda_table.png" alt="Hyla sarda times" style="height:70%; width:70%;"/></p>
 <p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/Hyla-sarda_graph.png" alt="Hyla sarda Times Graph" style="height:60%; width:60%;"/></p>
 
