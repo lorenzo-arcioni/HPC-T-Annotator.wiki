@@ -9,7 +9,7 @@ A performance analysis was carried out on the entire application aimed at estima
 | 200            | 2.01                | 10.56             | 50.60               | 9.63              |
 | 300            | 1.38                | 12.22             | 73.70               | 8.32              |
 
-<p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/Hyla-sarda_graph.png" alt="Hyla sarda Times Graph" style="height:60%; width:60%;"/></p>
+<p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/expected_time.png" alt="Hyla sarda Times Graph" style="height:60%; width:60%;"/></p>
 
 We notice how the overall execution time continues to decrease as the number of processes used increases; this data does not surprise us as we expect this trend until the number of processes equals the number of sequences (in this way, each process is assigned only one sequence). However, this is not always possible, as the number of sequences can be very high and it would not be possible to have such a high number of nodes on physical machines.
 
@@ -29,12 +29,12 @@ The following benchmark was executed using Diamond on the Swiss-Prot protein dat
 | *Hyla sarda*               | 1,295,741    | 200            | 2.01                | 7.56              |
 
 
-<p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/diamond_graph.png" alt="Organisms Times Graph" style="height:80%; width:80%;"/></p>
+<p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/swissprot_times.png" alt="Organisms Times Graph" style="height:80%; width:80%;"/></p>
 
 ## Speed-Up analysis
 
 Speed-up is a metric used to measure the improvement in performance of a program or system when executing a specific task using multiple processors or resources, compared to when using a single processor or resource. It is defined as the ratio of the time taken to complete the task using a single processor or resource, to the time taken to complete the same task using multiple processors or resources.
 
-<p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/Hyla-sarda_speedup.png" alt="Hyla sarda Speed-Up Graph" style="height:40%; width:40%;"/></p>
+<p align="center"><img src="https://github.com/lorenzo-arcioni/HPC-Annotator/blob/main/Images/speedup.png" alt="Hyla sarda Speed-Up Graph" style="height:40%; width:40%;"/></p>
 
 As we can see, the software's speed-up is expected to increase as the number of processors available for computation increases. In other words, the more processes (jobs) we use to divide the workload of the annotation software, the greater performance gain we would have.
