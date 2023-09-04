@@ -30,8 +30,6 @@ Remember that it is absolutely necessary that the paths provided as input to the
     The number of threads to assign to each process.
 - `--slurm`
     Use this option only if the computation will be run on a cluster with Slurm as the workload manager.
-- `--htcondor`
-    Use this option only if the computation will be run on a cluster with HTCondor as the workload manager.
 
 ### BLAST/Diamond further options
 It is of course possible to give further options to the BLAST and Diamond software, this is done via prepared files located in the **Bases** directory.
@@ -75,10 +73,6 @@ Once this is done, you have everything you need to manage and start the computat
 
 ```sh
 sbatch start.sh
-```
-Or (if you are on HTCondor):
-```sh
-condor_submit start.sh
 ```
 
 At the end of the calculation, the output will be in the **tmp** directory with the name **final_blast.tsv**.
