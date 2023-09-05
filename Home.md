@@ -1,12 +1,3 @@
 # Introduction
 
-HPC-T-Annotator is a parallelization tool that increases the performance of BLAST and Diamond alignment software. 
-
-The key features are:
-
--   Splits the Multi-FASTA input file into more partials Multi-FASTAs.
--   Run simultaneously BLAST/Diamond sequence aligner for protein and translated DNA searches on HPC machine on partials inputs.
--   Gather and merge all partials outputs from the BLAST/Diamond and give the final result.
--   Provide a GUI that allows to generate dynamic scripts for the computation.
-
-The software was developed to be used on large clusters with high performance and not overloaded. If the cluster where it runs is overloaded and the jobs fail to start simultaneously, there will be a considerable degradation in performance.
+The HPC-T-Annotator tool is an efficient solution for parallelizing homology annotation software, significantly reducing waiting times and enabling the processing of large transcriptomes, particularly beneficial for eukaryotic ones with substantial data. It's revealed that transcriptome size, rather than the number of sequences, mainly affects execution time, and partitioning the transcriptome into manageable sequence files enhances computational efficiency and parallelism. This tool reduces execution and waiting times from days to hours or even minutes, offering a user-friendly graphical interface and command-line execution options. It's adaptable for concurrent annotation of multiple transcriptomes across diverse databases, enhancing the analysis of extensive 'omics datasets. Moreover, its scalable and efficient framework makes it suitable for parallelizing various bioinformatics tasks, potentially advancing research in the field. Future IT adaptations are planned to expand its compatibility to clusters with schedulers other than SLURM, further broadening its user base.
