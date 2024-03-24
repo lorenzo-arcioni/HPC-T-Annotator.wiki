@@ -11,23 +11,23 @@ Remember that it is absolutely necessary that the paths provided as input to the
     Path to the binary file (Diamond or BLAST). 
 - `-T <function>`
     blastp and blastx are available.
+- `-p <number_of_processes>`
+    Number of processes to split the computation into. Consider that the higher the number of processes, the more time will be needed for pre-processing. A range from 5 to 500 is recommended. Note that the number of processes must **never** exceed the number of sequences.
+- `-t <threads>`
+    The number of threads that each process can use. 
 
 ### Other options
 
 - `-h`
     Shows the usage of the software.
-- `-p <number_of_processes>`
-    Number of processes to generate. Consider that the higher the number of processes, the more time will be needed for pre-processing. A range from 5 to 500 is recommended. Note that the number of processes must **never** exceed the number of sequences.
 - `-f <6_BLAST_outformat>`
     The 6th tabular BLAST outformat, for example this is the default outformat:
     ```sh
     -f "6 qseqid sseqid slen qstart qend length mismatch gapopen gaps sseq"
     ```
-    Make sure that the required information is present in the database. 
+    Make sure that the required information is present in the reference database. 
 - `-D`
     If we want to use the Diamond software.
-- `-t`
-    The number of threads to assign to each process.
 - `--slurm`
     Use this option only if the computation will be run on a cluster with Slurm as the workload manager.
 
