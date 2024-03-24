@@ -19,4 +19,4 @@ And finally we run the **main** script with the following parameters, the comput
 ```sh
 ./main.sh -i ./Tutorial/Altererythrobacter_sp/GIMP01.1.fsa_nt -t 4 -b `diamond path` -d `database path` -T blastx -p 2 -D
 ```
-Eventually, we will find the output file of the calculation in the **tmp** directory with the name **final_blast.tsv**.
+Once the computation is completed, you will find the output file of the calculation in the **tmp** directory with the name **final_blast.tsv**.
